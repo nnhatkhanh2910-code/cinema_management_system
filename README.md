@@ -265,16 +265,14 @@ Potential future enhancements:
 ## ER Diagram
 
 ```markdown
-Add image here:
-![ER Diagram](diagrams\er_diagram.png)
+![ER Diagram](https://github.com/nnhatkhanh2910-code/cinema_management_system/blob/main/diagrams/data_flow_diagram.png?raw=true)
 
 ```
 
 ## Data Flow Diagram
 
 ```markdown
-Add image here:
-![DFD](diagrams/data_flow_diagram.png)
+![DFD](https://github.com/nnhatkhanh2910-code/cinema_management_system/blob/main/diagrams/er_diagram.png?raw=true)
 ```
 
 ---

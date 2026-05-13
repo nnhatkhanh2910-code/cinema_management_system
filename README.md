@@ -263,26 +263,20 @@ Potential future enhancements:
 # 🖼 Database Diagrams
 
 ## ER Diagram
+<img width="677" height="685" alt="Image" src="https://github.com/user-attachments/assets/590e707a-bacd-465f-bd3a-d808e34ea370" />
 
-```markdown
-![ER Diagram](https://github.com/nnhatkhanh2910-code/cinema_management_system/blob/main/diagrams/data_flow_diagram.png?raw=true)
 
-```
+
+
 
 ## Data Flow Diagram
+<img width="3860" height="1713" alt="Image" src="https://github.com/user-attachments/assets/1ea94fe2-deaa-4548-87fa-cfdaf3d8ab87" />
 
-```markdown
-![DFD](https://github.com/nnhatkhanh2910-code/cinema_management_system/blob/main/diagrams/er_diagram.png?raw=true)
-```
 
 ---
 
 # 👨‍💻 Authors
-
-**DATCOM Lab**  
 NEU – College of Technology  
 National Economics University
+📧 nnhatkhanh2910@gmail.com
 
-📧 hung.tran@neu.edu.vn
-
----# cinema_management_system
